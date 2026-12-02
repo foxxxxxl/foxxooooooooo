@@ -1,6 +1,6 @@
 {
   "version": "3.1",
   "url": "https://pan.xunlei.com/s/VP7p8E-WyvSffodHzPNAuy90A1?pwd=x5cd#",
-  "note": "1. 桌宠形象增加至8种deepseek gpt claude等可选\n2. 语音回复支持 5 家厂商：Fish Audio、MiniMax、阿里百炼、ElevenLabs、火山引擎，每家可一键复制官网链接\n3. 语音配置改为填「密钥 + 音色 ID + 模型」，不用再粘 curl；切换厂商自动拉取可选音色/模型\n4. 语音配置只在打开「语音回复」开关后才显示，关闭即隐藏/n5.修复回复气泡距离桌宠过远问题",
-  "minVersion": "2.0"
+  "note": "1. 桌宠形象增加至8种deepseek gpt claude等可选\n2. 语音回复支持 5 家厂商：Fish Audio、MiniMax、阿里百炼、ElevenLabs、火山引擎，每家可一键复制官网链接\n3. 语音配置改为填「密钥 + 音色 ID + 模型」，不用再粘 curl；切换厂商自动拉取可选音色/模型\n4. 语音配置只在打开「语音回复」开关后才显示，关闭即隐藏\n5.修复回复气泡距离桌宠过远问题",
+  "minVersion": "3.1"
 }
