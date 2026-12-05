@@ -1,6 +1,6 @@
 {
-  "version": "3.1",
-  "url": "https://pan.xunlei.com/s/VP7p8E-WyvSffodHzPNAuy90A1?pwd=x5cd#",
-  "note": "1. 桌宠形象增加至8种deepseek gpt claude等可选\n2. 语音回复支持 5 家厂商：Fish Audio、MiniMax、阿里百炼、ElevenLabs、火山引擎，每家可一键复制官网链接\n3. 语音配置改为填「密钥 + 音色 ID + 模型」，不用再粘 curl；切换厂商自动拉取可选音色/模型\n4. 语音配置只在打开「语音回复」开关后才显示，关闭即隐藏\n5.修复回复气泡距离桌宠过远问题",
+  "version": "3.1.5",
+  "url": "https://pan.baidu.com/s/1sF1f7LqGr5l3aK_DRfgSog?pwd=7v9d",
+  "note": "1. 白嫖页新增「云翼AI」（天翼AI开放平台）\n2. 硅基流动改为「一键获取免费模型」，只保留零价格模型（当前 11 个），付费模型自动过滤\n3. 网关页语音接口新增「硅基流动」：音色写「模型名:音色」\n本次更新只进行了列表改动无需要不用进行更新",
   "minVersion": "3.1"
 }
