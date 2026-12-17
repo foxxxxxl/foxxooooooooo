@@ -1,6 +1,6 @@
 {
-  "version": "3.5.1",
-  "url": "https://pan.baidu.com/s/1b00rjHkIZPNajgGITSQRBQ?pwd=e4ht",
-  "note": "非常抱歉，由于对模型测试的疏忽，3.5版本出现了严重的漏洞。kilo组服务商最近模型经常出现首字40-60s才回复，这并不构成报错，却占用大量缓存时间。所以又更新了一版，自动模型首字大于3s触发轮询。并且之前由于中文报错嵌入导致众多模型上游不认返回报错，这个版本也解决了。\n1.解决自动模型首字延迟\n2.解决自选模型失败\n3.解决选模型页面底部ui问题",
+  "version": "3.5.2",
+  "url": "https://pan.baidu.com/s/1dbp-wIPL6b4Y4enyWPZzQA?pwd=8564",
+  "note": "1.新增对话页面，由于本软件是WebView架构，所以功能有限。实际调用推荐使用eta dshgo等开源agent agent合集https://pan.baidu.com/s/1vaJOifBtGljAeGtBHKeQ3w?pwd=ardv \n2.修复WebView视图初始化加载问题\n3.修复部分界面UI的bug",
   "minVersion": "3.5"
 }
