@@ -1,6 +1,6 @@
 {
-  "version": "3.5.2",
-  "url": "https://pan.baidu.com/s/1dbp-wIPL6b4Y4enyWPZzQA?pwd=8564",
-  "note": "1.新增对话页面，由于本软件是WebView架构，所以功能有限。实际调用推荐使用eta dshgo等开源agent agent合集https://pan.baidu.com/s/1vaJOifBtGljAeGtBHKeQ3w?pwd=ardv \n2.修复WebView视图初始化加载问题\n3.修复部分界面UI的bug",
-  "minVersion": "3.5"
+  "version": "3.5.5",
+  "url": "https://pan.baidu.com/s/1pUUNrTp1m6zkE1aC-baP8A?pwd=pwdx",
+  "note": "新增wokebuddy号池 \n支持国内版国际版登录 \n支持一键自动签到（每天签到领取100积分≈4000万deepseek-v4.1-flash token）\n hy4flash-free目前支持免费调用 \n内置指纹伪装 固定代理 内容防火墙 并发上限 封控识别 风控管理等措施进行伪装防封号（不保证不会被封号，只能说尽力去做防封控措施了）\n反代就有可能被官方封号，请不要使用主账号，担心被封号就别用，封号概不负责。",
+  "minVersion": "3.5.5"
 }
