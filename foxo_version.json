@@ -1,6 +1,6 @@
 {
-  "version": "3.5.5",
-  "url": "https://pan.baidu.com/s/1pUUNrTp1m6zkE1aC-baP8A?pwd=pwdx",
-  "note": "新增wokebuddy号池 \n支持国内版国际版登录 \n支持一键自动签到（每天签到领取100积分≈4000万deepseek-v4.1-flash token）\n hy4flash-free目前支持免费调用 \n内置指纹伪装 固定代理 内容防火墙 并发上限 封控识别 风控管理等措施进行伪装防封号（不保证不会被封号，只能说尽力去做防封控措施了）\n反代就有可能被官方封号，请不要使用主账号，担心被封号就别用，封号概不负责。",
+  "version": "3.5.6",
+  "url": "https://pan.baidu.com/s/1cipXF_fH1_OLNR2Z-MMCKw?pwd=n0ok",
+  "note": "3.5.5版本wokebuddy报错问题已修复，经实测本版本可以正常完成项目（工具调用 执行指令 操作终端 文件编辑等测试），且并未触发封号。昨天更新了的再重新更新一下吧。\n新增wokebuddy号池 \n支持国内版国际版登录 \n支持一键自动签到（每天签到领取100积分≈4000万deepseek-v4.1-flash token）\n hy4flash-free目前支持免费调用 \n内置指纹伪装 固定代理 内容防火墙 并发上限 封控识别 风控管理等措施进行伪装防封号（不保证不会被封号，只能说尽力去做防封控措施了）\n反代就有可能被官方封号，请不要使用主账号，担心被封号就别用，封号概不负责。",
   "minVersion": "3.5.5"
 }
