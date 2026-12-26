@@ -1,6 +1,6 @@
 {
   "version": "3.5.7",
-  "url": "https://pan.baidu.com/s/1qZSlv7_Tnm8ZkhJpNU4XQw?pwd=8b69",
-  "note": "解决在DSH GO与deepseekharness以及其他dsh容器agent无法调用的问题［解决400报错问题］\n本次修复及更新使用3.5.6版本foxo内置的wokebuddy反代完成\n反代就有可能被官方封号，请不要使用主账号，担心被封号就别用，封号概不负责。",
+  "url": "https://pan.baidu.com/s/1aKhp1lD_1-khQMwMaTnkPg?pwd=bnlr",
+  "note": "解决在DSH GO与deepseekharness以及其他dsh容器agent无法调用的问题［解决400报错问题］\n新增国际版签到每日25积分\n本次修复及更新使用3.5.6版本foxo内置的wokebuddy反代完成\n反代就有可能被官方封号，请不要使用主账号，担心被封号就别用，封号概不负责。",
   "minVersion": "3.5.6"
 }
